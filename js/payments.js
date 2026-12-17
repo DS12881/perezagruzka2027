@@ -13,10 +13,10 @@
  */
 window.PEREZAGRUZKA_PAYMENTS = {
   revizia: "",
-  planer: "",
-  finance: "",
-  arka: "",
-  bundle: ""
+  planer: "https://link.payform.ru/?paymentLinkId=af3c8e52-eb3a-4c95-9e12-f0f83ba9cc2c",
+  finance: "https://link.payform.ru/?paymentLinkId=43c7d0cc-7dbc-4a8f-88cb-c2fd8c65b28d",
+  arka: "https://link.payform.ru/?paymentLinkId=cc41a0bb-3415-40d1-b356-3f1942cb9fbf",
+  bundle: "https://link.payform.ru/?paymentLinkId=4ed5406a-4cd5-47d6-a115-eda6652d2b32"
 };
 
 (function () {
