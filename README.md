@@ -11,11 +11,11 @@ https://perezagruzka2027.ru/
 
 `js/payments.js`
 
-В объекте `PEREZAGRUZKA_PAYMENTS` у четырёх платных товаров стоят ссылки Продамуса. У бесплатной тетради `revizia` строка пустая, поэтому её кнопка показывает неактивную подпись «Скоро», пока не появится ссылка на PDF. Формат такой:
+В объекте `PEREZAGRUZKA_PAYMENTS` у четырёх платных товаров стоят ссылки Продамуса. Бесплатная тетрадь `revizia` ведёт в Telegram-бот `@perezagruzka2027_bot`. Формат такой:
 
 ```js
 window.PEREZAGRUZKA_PAYMENTS = {
-  revizia: "https://…",  // выдача бесплатного PDF
+  revizia: "https://t.me/perezagruzka2027_bot",  // выдача бесплатного PDF через бота
   planer:  "https://…",  // Продамус, 499 ₽
   finance: "https://…",  // Продамус, 490 ₽
   arka:    "https://…",  // Продамус, 590 ₽

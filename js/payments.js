@@ -12,7 +12,7 @@
  *   bundle  — Продамус, комплект «Перезагрузка 2027»: все 3 планера, 990 ₽
  */
 window.PEREZAGRUZKA_PAYMENTS = {
-  revizia: "",
+  revizia: "https://t.me/perezagruzka2027_bot",
   planer: "https://link.payform.ru/?paymentLinkId=af3c8e52-eb3a-4c95-9e12-f0f83ba9cc2c",
   finance: "https://link.payform.ru/?paymentLinkId=43c7d0cc-7dbc-4a8f-88cb-c2fd8c65b28d",
   arka: "https://link.payform.ru/?paymentLinkId=cc41a0bb-3415-40d1-b356-3f1942cb9fbf",
