@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Перезагрузка 2027</title>
+  <meta name="description" content="Выбери, с чего начнём">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1f2a44">
+  <link rel="canonical" href="https://perezagruzka2027.ru/go/">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Перезагрузка 2027">
+  <meta property="og:description" content="Выбери, с чего начнём">
+  <meta property="og:url" content="https://perezagruzka2027.ru/go/">
+  <meta property="og:image" content="https://perezagruzka2027.ru/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1f2a44;
+      --ink-soft: #4a5972;
+      --ink-muted: #7a879b;
+      --teal: #2a9d8f;
+      --teal-dark: #1f6f66;
+      --mint: #e3f2ef;
+      --sand: #f7f3ea;
+      --paper: #fffcf7;
+      --white: #ffffff;
+      --line: #c5d3d0;
+      --shadow: 0 16px 40px rgba(31, 42, 68, 0.08);
+      --radius: 20px;
+    }
+
+    *,
+    *::before,
+    *::after { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--sand);
+      font-family: Manrope, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    a { color: var(--teal-dark); text-underline-offset: 3px; }
+    a:hover { color: var(--teal); }
+
+    .page {
+      min-height: 100%;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      width: min(420px, calc(100% - 32px));
+      margin: 0 auto;
+      padding:
+        calc(28px + env(safe-area-inset-top))
+        0
+        calc(24px + env(safe-area-inset-bottom));
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .brand img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: Unbounded, Manrope, "Segoe UI", sans-serif;
+      font-weight: 600;
+      font-size: clamp(1.35rem, 6.2vw, 1.7rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+
+    .lede {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 1.02rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 650;
+      text-align: center;
+      text-decoration: none;
+      text-wrap: balance;
+      border: 2px solid transparent;
+      line-height: 1.3;
+    }
+
+    .btn-primary {
+      min-height: 64px;
+      padding: 16px 16px;
+      background: var(--teal);
+      color: var(--white);
+      font-size: 0.98rem;
+      box-shadow: var(--shadow);
+    }
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: var(--teal-dark);
+      color: var(--white);
+    }
+
+    .btn-secondary {
+      min-height: 56px;
+      padding: 14px 16px;
+      background: var(--paper);
+      color: var(--ink);
+      border-color: var(--line);
+      font-size: 0.96rem;
+    }
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      border-color: var(--teal);
+      color: var(--teal-dark);
+    }
+
+    .max-link {
+      display: block;
+      margin: 10px 0 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+    .max-link a { color: var(--ink-muted); }
+    .max-link a:hover,
+    .max-link a:focus-visible { color: var(--teal-dark); }
+
+    .site-link {
+      margin-top: auto;
+      padding-top: 32px;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+    .site-link a { color: var(--ink-muted); }
+    .site-link a:hover,
+    .site-link a:focus-visible { color: var(--teal-dark); }
+
+    .btn:focus-visible,
+    .max-link a:focus-visible,
+    .site-link a:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="brand">
+      <img src="../images/logo.png" width="72" height="72" alt="Логотип Перезагрузка 2027">
+      <h1>Перезагрузка 2027</h1>
+      <p class="lede">Выбери, с чего начнём</p>
+    </header>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://t.me/perezagruzka2027_bot?start=ig_bio">Планеры 2027 — бесплатная «Ревизия 2026»</a>
+      <a class="btn btn-secondary" href="https://t.me/Perezagruzka_cv_bot?start=ig_bio">Резюме под вакансию — бесплатная проверка</a>
+      <p class="max-link"><a href="https://max.ru/se1000023281_bot?start=ig_bio">Нет Telegram? Проверить резюме в MAX</a></p>
+    </div>
+
+    <p class="site-link"><a href="https://perezagruzka2027.ru/">Сайт с планерами</a></p>
+  </main>
+</body>
+</html>
